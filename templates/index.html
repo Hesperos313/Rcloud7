@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rcloud - Web Design & Optimization</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container navbar-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <!-- Background Gradient: Vibrant blue to deep violet-blue -->
+                        <linearGradient id="logo-bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#4F6AF6" />
+                            <stop offset="100%" stop-color="#2563EB" />
+                        </linearGradient>
+                        <!-- Cloud Gradient: Soft white/silver to subtle shadow blue-gray -->
+                        <linearGradient id="cloud-base" x1="12" y1="12" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFFFFF" />
+                            <stop offset="60%" stop-color="#F8FAFC" />
+                            <stop offset="100%" stop-color="#E2E8F0" />
+                        </linearGradient>
+                        <!-- Highlight Gradient -->
+                        <linearGradient id="cloud-highlight" x1="15" y1="12" x2="25" y2="25"
+                            gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.8" />
+                            <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0.1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Rounded square background -->
+                    <rect width="40" height="40" rx="10" fill="url(#logo-bg)" />
+
+                    <!-- Cloud Shadow (rendered as duplicate path with offset and opacity) -->
+                    <path
+                        d="M28 24.5c1.1 0 2-.9 2-2 0-.9-.6-1.7-1.4-1.9.1-.4.1-.7.1-1.1 0-2.8-2.2-5-5-5-1.9 0-3.6 1.1-4.4 2.7-.5-.4-1.1-.7-1.8-.7-1.7 0-3 1.3-3 3 0 .2 0 .4.1.6C13.1 20.5 12 21.9 12 23.5c0 1.9 1.6 3.5 3.5 3.5h12.5c.6 0 1-.4 1-1v-.5z"
+                        fill="#1E293B" opacity="0.2" transform="translate(0, 1.5)" />
+
+                    <!-- Main Cloud Body -->
+                    <path
+                        d="M28 24.5c1.1 0 2-.9 2-2 0-.9-.6-1.7-1.4-1.9.1-.4.1-.7.1-1.1 0-2.8-2.2-5-5-5-1.9 0-3.6 1.1-4.4 2.7-.5-.4-1.1-.7-1.8-.7-1.7 0-3 1.3-3 3 0 .2 0 .4.1.6C13.1 20.5 12 21.9 12 23.5c0 1.9 1.6 3.5 3.5 3.5h12.5c.6 0 1-.4 1-1v-.5z"
+                        fill="url(#cloud-base)" />
+
+                    <!-- Cloud Foreground Puff for 3D Volume/Realism -->
+                    <path
+                        d="M25 24.5c.8 0 1.5-.7 1.5-1.5 0-.7-.5-1.3-1.1-1.4.1-.3.1-.5.1-.8 0-2.1-1.7-3.8-3.8-3.8-1.4 0-2.7.8-3.3 2-.4-.3-.8-.5-1.4-.5-1.3 0-2.3 1-2.3 2.3 0 .2 0 .3.1.5C13.8 21.5 13 22.5 13 23.8c0 1.4 1.2 2.6 2.6 2.6H24c.4 0 .8-.3.8-.8v-.4z"
+                        fill="url(#cloud-highlight)" opacity="0.95" />
+
+                    <!-- Extra accent puff for soft realistic glow -->
+                    <circle cx="21" cy="19" r="3.5" fill="#FFFFFF" opacity="0.4" style="mix-blend-mode: overlay;" />
+                </svg>
+                <span class="logo-text">Rcloud</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">HOME</a>
+                <a href="#services">SERVICES</a>
+                <a href="#portfolio">PORTFOLIO</a>
+                <a href="#about">ABOUT</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+            <div class="nav-contact">
+                <span class="phone-number">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                    99024 58435
+                </span>
+                <a href="#contact" class="btn btn-outline-gold">LET'S TALK &rarr;</a>
+                <button id="weather-toggle" class="btn-weather" aria-label="Toggle Weather">
+                    <svg class="weather-toggle-svg" width="24" height="24" viewBox="0 0 32 32" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <!-- Sun element -->
+                        <circle class="svg-sun" cx="12" cy="12" r="5" fill="#F59E0B" />
+                        <!-- Sun rays -->
+                        <g class="svg-sun-rays" stroke="#F59E0B" stroke-width="2" stroke-linecap="round">
+                            <line x1="12" y1="4" x2="12" y2="2" />
+                            <line x1="12" y1="20" x2="12" y2="22" />
+                            <line x1="4" y1="12" x2="2" y2="12" />
+                            <line x1="20" y1="12" x2="22" y2="12" />
+                            <line x1="6.34" y1="6.34" x2="4.93" y2="4.93" />
+                            <line x1="17.66" y1="17.66" x2="19.07" y2="19.07" />
+                            <line x1="6.34" y1="17.66" x2="4.93" y2="19.07" />
+                            <line x1="17.66" y1="6.34" x2="19.07" y2="4.93" />
+                        </g>
+                        <!-- Cloud element -->
+                        <path class="svg-cloud"
+                            d="M22 20c.8 0 1.5-.7 1.5-1.5 0-.7-.5-1.3-1.1-1.4.1-.3.1-.5.1-.8 0-2.1-1.7-3.8-3.8-3.8-1.4 0-2.7.8-3.3 2-.4-.3-.8-.5-1.4-.5-1.3 0-2.3 1-2.3 2.3 0 .2 0 .3.1.5C10.8 17 10 18 10 19.3c0 1.4 1.2 2.6 2.6 2.6H21c.4 0 .8-.3.8-.8v-.4z"
+                            fill="#E2E8F0" />
+                        <!-- Rain elements -->
+                        <g class="svg-rain" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity="0">
+                            <line x1="13" y1="24" x2="12" y2="27" />
+                            <line x1="17" y1="24" x2="16" y2="27" />
+                            <line x1="21" y1="24" x2="20" y2="27" />
+                        </g>
+                    </svg>
+                </button>
+                <button id="mobile-menu-toggle" class="hamburger-menu" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-menu-drawer" id="mobile-menu-drawer">
+        <nav class="mobile-nav-links">
+            <a href="#home">HOME</a>
+            <a href="#services">SERVICES</a>
+            <a href="#portfolio">PORTFOLIO</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+            <a href="tel:+919902458435" class="mobile-nav-phone"
+                style="display: flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 20px; text-decoration: none; color: var(--text-secondary); font-weight: 600;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                </svg>
+                99024 58435
+            </a>
+        </nav>
+    </div>
+
+    <!-- Horizontal Scroll Section -->
+    <div class="horizontal-scroll-wrapper" id="horizontal-scroll-wrapper">
+        <div class="horizontal-scroll-container" id="horizontal-scroll-container">
+
+            <!-- Slide 1: Splash/Intro -->
+            <section class="horizontal-slide intro-splash" id="intro-splash">
+                <!-- Realistic CSS Clouds -->
+                <!-- Background Clouds (behind text) -->
+                <div class="cloud-scene background-clouds" id="cloud-scene">
+                    <div class="lightning-flash-overlay"></div>
+                    <!-- Lightning Bolts -->
+                    <svg class="lightning-bolt lightning-1" viewBox="0 0 24 40">
+                        <path d="M15 0 L2 22 H11 L9 40 L22 18 H13 L15 0 Z" fill="#FDE047" />
+                    </svg>
+                    <svg class="lightning-bolt lightning-2" viewBox="0 0 24 40">
+                        <path d="M15 0 L2 22 H11 L9 40 L22 18 H13 L15 0 Z" fill="#FDE047" />
+                    </svg>
+                    <div class="cloud cloud-2"></div>
+                    <div class="cloud cloud-3"></div>
+                    <div class="cloud cloud-4"></div>
+                    <div class="cloud cloud-5"></div>
+                    <!-- Rain Container -->
+                    <div class="rain-container"></div>
+                </div>
+
+                <!-- Foreground Clouds (in front of text) -->
+                <div class="cloud-scene foreground-clouds">
+                    <div class="cloud cloud-1"></div>
+                </div>
+                <div class="intro-content">
+                    <h1 class="splash-title reveal">Rcloud</h1>
+                    <p class="splash-subtitle reveal">Designing the digital future.</p>
+                    <div class="scroll-indicator reveal">
+                        <span>Scroll Down</span>
+                        <div class="mouse-icon"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 2: Main Hero (Home Page) -->
+            <section class="horizontal-slide hero" id="home">
+                <div class="hero-glow-ring"></div>
+                <div class="container hero-container">
+                    <p class="subtitle reveal">WEBSITE DEVELOPMENT COMPANY IN CHENNAI</p>
+                    <h1 class="headline reveal">We build high-converting websites<br>that act as your <span
+                            class="highlight-italic">best salesperson</span>.</h1>
+                    <p class="description reveal">
+                        Rcloud is a web design and optimization agency based in Chrompet,<br>Chennai. We design fast,
+                        conversion-optimized storefronts and applications<br>with an average turnaround of 2 weeks and a
+                        **3x performance lift** for local<br>businesses.
+                    </p>
+
+                    <div class="cta-group reveal">
+                        <a href="#contact" class="btn btn-gold">BOOK 20-MIN STRATEGY CALL</a>
+                        <a href="https://wa.me/919902458435" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-black">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                            CHAT ON WHATSAPP
+                        </a>
+                    </div>
+
+                    <div class="expertise-links reveal">
+                        <span class="expertise-label">EXPERTISE:</span>
+                        <a href="#">SEO Audit</a> &middot;
+                        <a href="#">E-commerce Stores</a> &middot;
+                        <a href="#">WhatsApp Automation</a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Vertical Scrolling Sections -->
+    <div class="vertical-sections">
+
+        <section class="stats">
+            <div class="container stats-container">
+                <div class="stat-item reveal reveal-left">
+                    <div class="stat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number">40+</h3>
+                    <p class="stat-label">CLIENTS</p>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                            </polygon>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number">98%</h3>
+                    <p class="stat-label">SATISFACTION</p>
+                </div>
+                <div class="stat-item reveal">
+                    <div class="stat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                            <polyline points="17 6 23 6 23 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number">3&times;</h3>
+                    <p class="stat-label">AVG CONVERSION LIFT</p>
+                </div>
+                <div class="stat-item reveal reveal-right">
+                    <div class="stat-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                            <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                            <path d="M4 22h16"></path>
+                            <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                            <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                            <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="stat-number">2 wk</h3>
+                    <p class="stat-label">AVG TURNAROUND</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services page-section" id="services">
+            <div class="container">
+                <h2 class="section-title reveal">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card reveal reveal-left">
+                        <h3>Web Development</h3>
+                        <p>We build highly performant, accessible, and scalable web applications designed to convert
+                            visitors into customers.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <h3>SEO & Optimization</h3>
+                        <p>Complete technical SEO audits, site speed optimization, and strategy implementation to
+                            dominate search rankings.</p>
+                    </div>
+                    <div class="service-card reveal reveal-right">
+                        <h3>E-commerce</h3>
+                        <p>Custom Shopify and headless e-commerce solutions with frictionless checkout experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio page-section" id="portfolio">
+            <div class="container">
+                <h2 class="section-title reveal">Featured Portfolio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card reveal reveal-left">
+                        <div class="portfolio-image" style="background: linear-gradient(135deg, #e2e8f0, #cbd5e1);">
+                        </div>
+                        <h4>TechNova Dashboard</h4>
+                        <p>B2B SaaS Platform Redesign</p>
+                    </div>
+                    <div class="portfolio-card reveal reveal-right">
+                        <div class="portfolio-image" style="background: linear-gradient(135deg, #cbd5e1, #94a3b8);">
+                        </div>
+                        <h4>Aura Skincare</h4>
+                        <p>E-commerce Storefront</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about page-section" id="about">
+            <div class="container">
+                <h2 class="section-title reveal">About Rcloud</h2>
+                <p class="about-text reveal reveal-scale">
+                    We are a collective of digital craftsmen based in Chennai, obsessed with pushing the boundaries of
+                    web technology. Our mission is to transform local businesses with enterprise-grade web
+                    infrastructure and stunning visual design.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact page-section" id="contact">
+            <div class="container">
+                <div class="contact-header reveal">
+                    <h2 class="section-title">Let's Talk</h2>
+                    <p class="contact-text">Ready to start your next project? We're available for new collaborations.
+                    </p>
+                </div>
+
+                <form class="contact-form reveal reveal-scale">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us about your project" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold w-100">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
